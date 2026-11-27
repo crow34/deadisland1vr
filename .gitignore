@@ -1,0 +1,37 @@
+# Build outputs & release packages
+build/
+out/
+dist/
+*.zip
+*.7z
+
+# Runtime logs & backups
+*.log
+*.bak
+*.vanilla_bak
+
+# Visual Studio / IDE files
+.vs/
+.vscode/
+*.sln
+*.vcxproj*
+*.filters
+*.user
+*.suo
+*.opensdf
+*.sdf
+*.db
+CMakeUserPresets.json
+
+# Compiler / linker artifacts
+*.obj
+*.o
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.dll
+*.exe
+*.idb
+*.tlog
+*.lastbuildstate
